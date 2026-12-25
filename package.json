@@ -1,0 +1,27 @@
+
+{
+  "name": "cicd-test",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/shivam99392677/cicd-test#readme",
+  "bugs": {
+    "url": "https://github.com/shivam99392677/cicd-test/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shivam99392677/cicd-test.git"
+  },
+  "license": "ISC",
+  "author": "shivam",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.14",
+    "react": "^19.3.1"
+  }
+}
